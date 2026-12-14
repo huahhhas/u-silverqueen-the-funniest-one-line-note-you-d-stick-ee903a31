@@ -6,9 +6,8 @@ Writes one bathroom-mirror sticky note to /output/entry.txt.
 import os
 
 ENTRY = (
-    "Morning, gorgeous. You survived my snoring, so today's a win "
-    "already. Coffee's on, hot water's yours, toothpaste cap still "
-    "at large."
+    "Morning, gorgeous \u2014 you're late, you're loved, and that "
+    "toothpaste moustache owes rent."
 )
 
 
